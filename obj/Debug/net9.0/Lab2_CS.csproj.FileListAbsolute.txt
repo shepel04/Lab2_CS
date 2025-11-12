@@ -1,0 +1,14 @@
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/bin/Debug/net9.0/Lab2_CS
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/bin/Debug/net9.0/Lab2_CS.deps.json
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/bin/Debug/net9.0/Lab2_CS.runtimeconfig.json
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/bin/Debug/net9.0/Lab2_CS.dll
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/bin/Debug/net9.0/Lab2_CS.pdb
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/Lab2_CS.GeneratedMSBuildEditorConfig.editorconfig
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/Lab2_CS.AssemblyInfoInputs.cache
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/Lab2_CS.AssemblyInfo.cs
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/Lab2_CS.csproj.CoreCompileInputs.cache
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/Lab2_CS.dll
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/refint/Lab2_CS.dll
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/Lab2_CS.pdb
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/Lab2_CS.genruntimeconfig.cache
+/home/stm/Desktop/Unik/Paralel/Lab2_CS/obj/Debug/net9.0/ref/Lab2_CS.dll
